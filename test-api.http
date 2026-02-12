@@ -1,0 +1,18 @@
+### 1. Register User
+POST http://localhost:8080/Employee-RestApi-1.0-SNAPSHOT/api/auth/register
+Content-Type: application/json
+
+{ "username": "riyaz", "password": "pass123" }
+
+### 2. Login (copy the token from the response)
+POST http://localhost:8080/Employee-RestApi-1.0-SNAPSHOT/api/auth/login
+Content-Type: application/json
+
+{ "username": "riyaz", "password": "pass123" }
+
+### 3. Get Employees WITHOUT token (expect 401)
+GET http://localhost:8080/Employee-RestApi-1.0-SNAPSHOT/api/employees
+
+### 4. Get Employees WITH token (paste token from login response below)
+GET http://localhost:8080/Employee-RestApi-1.0-SNAPSHOT/api/employees
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyaXlheiIsInJvbGUiOiJVU0VSIiwiaWF0IjoxNzcwODYyMDM1LCJleHAiOjE3NzA4NjU2MzV9.BaIBukIh1yk8HQSt3IA_OO0ki5jA66GJvHC60WA3HSomlmEBBdBYpyKlsAX4Yg-B7RLRZX9Lq025TcQqGqLlgQ
