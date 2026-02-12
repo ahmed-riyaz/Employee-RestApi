@@ -2,7 +2,6 @@ package com.example.employeerestapi.resources;
 
 import com.example.employeerestapi.models.Employee;
 import com.example.employeerestapi.services.EmployeeServices;
-import jakarta.annotation.security.RolesAllowed;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
