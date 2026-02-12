@@ -21,7 +21,7 @@ public class JwtAuthFilter implements ContainerRequestFilter {
         String path = requestContext.getUriInfo().getPath();
 
         // Allow auth endpoints (register / login) without a token
-        if (path.startsWith("auth")) {
+        if (path.contains("auth")) {
             return;
         }
 
